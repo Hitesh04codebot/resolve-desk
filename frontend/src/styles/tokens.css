@@ -1,0 +1,25 @@
+/* Design tokens for ResolveDesk (Section 6.2). */
+:root {
+  --color-bg: #F6F8FA;
+  --color-surface: #FFFFFF;
+  --color-border: #E3E8EE;
+  --color-text: #0F172A;
+  --color-muted: #64748B;
+  --color-primary: #0F766E;
+  --color-primary-hover: #115E59;
+  --color-primary-soft: #E6F4F1;
+  --color-danger: #DC2626;
+  --color-danger-soft: #FEE2E2;
+  --color-success: #16A34A;
+  --color-success-soft: #DCFCE7;
+
+  --color-sidebar-bg: #0F172A;
+  --color-sidebar-text: #CBD5E1;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
