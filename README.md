@@ -293,98 +293,73 @@ Then open **http://localhost:5173** in your browser and sign in with the admin c
 
 ---
 
-## 📸 Screenshots
 
-> 💡 **How to add your screenshots:**
-> 1. Create a folder `docs/screenshots/` in the project root.
-> 2. Save each screenshot there (e.g. `login.png`).
-> 3. Replace the placeholder text under each heading with the image line shown in the comment.
+## 📸 Screenshots
 
 ### 🔑 Login and Registration
 
+![Login and Registration](https://github.com/user-attachments/assets/8e9de8d8-b51a-471d-a2fc-d96bc6b44ec3)
 
-```
-<img width="1835" height="911" alt="image" src="https://github.com/user-attachments/assets/8e9de8d8-b51a-471d-a2fc-d96bc6b44ec3" />
-
-```
-**Description:** *Add a short description, e.g. "Sign-in screen where users authenticate or register a new requester account."*
+**Description:** Sign-in screen where users authenticate or register a new requester account.
 
 ---
 
 ### 📝 Create Ticket (Requester)
 
+![Create Ticket](https://github.com/user-attachments/assets/9e2ab708-9110-44cc-8746-7c33e201f87d)
 
-```
-<img width="1851" height="908" alt="image" src="https://github.com/user-attachments/assets/9e2ab708-9110-44cc-8746-7c33e201f87d" />
-```
-**Description:** *e.g. "Form for raising a new ticket with title, description, category and priority."*
+**Description:** Form for raising a new ticket with title, description, category and priority.
 
 ---
 
 ### 📋 My Tickets (Requester)
 
+![My Tickets](https://github.com/user-attachments/assets/c1c9c755-22f5-4635-8139-9a95cd6209dd)
 
-```
-<img width="1847" height="912" alt="image" src="https://github.com/user-attachments/assets/c1c9c755-22f5-4635-8139-9a95cd6209dd" />
-```
-**Description:** *e.g. "List of the requester's own tickets with status, priority and due date."*
+**Description:** List of the requester's tickets with status, priority and due date.
 
 ---
 
 ### 🔍 Ticket Detail and Activity Timeline
 
+![Ticket Detail](https://github.com/user-attachments/assets/848ee711-b3cb-40e3-bccb-e92e98a6a226)
 
-```
-<img width="1832" height="915" alt="image" src="https://github.com/user-attachments/assets/848ee711-b3cb-40e3-bccb-e92e98a6a226" />
-```
-**Description:** *e.g. "Full ticket view showing replies, internal notes and the immutable activity timeline."*
+**Description:** Full ticket view showing replies, internal notes and the activity timeline.
 
 ---
 
 ### 🛠️ Agent Queue
 
+![Agent Queue](https://github.com/user-attachments/assets/7f6f15f4-7fc5-43c0-940d-e7842e6489b4)
 
-```
-<img width="448" height="606" alt="image" src="https://github.com/user-attachments/assets/7f6f15f4-7fc5-43c0-940d-e7842e6489b4" />
-
-```
-**Description:** *e.g. "All tickets view for agents, with options to claim, assign and update status."*
+**Description:** Agent ticket queue with options to claim, assign and update ticket status.
 
 ---
 
 ### 📊 Admin Dashboard
 
-```
-<img width="1845" height="915" alt="image" src="https://github.com/user-attachments/assets/5dfa303f-9a27-4a58-8735-6ebe7def745e" />
-```
-**Description:** *e.g. "Team dashboard with ticket counts and 30-day average resolution time."*
+![Admin Dashboard](https://github.com/user-attachments/assets/5dfa303f-9a27-4a58-8735-6ebe7def745e)
+
+**Description:** Team dashboard showing ticket counts and 30-day average resolution time.
 
 ---
 
 ### 👥 User Management (Admin)
 
-<!-- ![User Management](docs/screenshots/user-management.png) -->
-```
-<img width="1828" height="912" alt="image" src="https://github.com/user-attachments/assets/5ce5352f-ff22-43d9-a324-c25467726796" />
+![User Management](https://github.com/user-attachments/assets/5ce5352f-ff22-43d9-a324-c25467726796)
 
-```
-**Description:** *e.g. "Admin screen for creating users, changing roles and activating or deactivating accounts."*
+**Description:** Admin screen for creating users, changing roles and managing account activation.
 
 ---
 
 ### 🗂️ Category Management (Admin)
 
-<!-- ![Category Management](docs/screenshots/categories.png) -->
-```
-<img width="1827" height="912" alt="image" src="https://github.com/user-attachments/assets/c11253c2-da31-440f-a910-f4b68cfd47a3" />
+![Category Management](https://github.com/user-attachments/assets/c11253c2-da31-440f-a910-f4b68cfd47a3)
 
-```
-**Description:** *e.g. "Admin screen for adding and editing ticket categories."*
+**Description:** Admin screen for adding and editing ticket categories.
 
 ---
 
-
----
 
 ## 🧪 Testing
 
