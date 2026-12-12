@@ -32,6 +32,13 @@ export function AppLayout() {
 
   return (
     <div className="app-shell">
+      {sidebarOpen && (
+        <div
+          className="sidebar-backdrop"
+          aria-hidden="true"
+          onClick={() => setSidebarOpen(false)}
+        />
+      )}
       <aside className={`sidebar ${sidebarOpen ? 'open' : ''}`} aria-label="Sidebar navigation">
         <div className="sidebar-brand">
           <Headphones size={20} />

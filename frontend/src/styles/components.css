@@ -470,3 +470,275 @@
     border-bottom-right-radius: 0;
   }
 }
+
+
+/* ==========================================================================
+   UI Animations & Visual Enhancements
+   ========================================================================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(15, 118, 110, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(15, 118, 110, 0);
+  }
+}
+
+/* Smooth page & card entrances */
+.main-content > * {
+  animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.card,
+.stat-card {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(15, 23, 42, 0.12);
+  border-color: rgba(15, 118, 110, 0.25);
+}
+
+/* Button micro-interactions */
+.btn {
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.28);
+}
+
+/* Table row hover */
+.data-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+/* Sidebar nav link polish */
+.sidebar-link {
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.sidebar-link:hover {
+  transform: translateX(2px);
+}
+
+/* Split-screen Auth Layout */
+.auth-split {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--color-bg);
+}
+
+.auth-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 48px;
+  background: radial-gradient(circle at 20% 20%, #134e4a 0%, #0f172a 70%);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.auth-visual-img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.4);
+  animation: floatSlow 5s ease-in-out infinite;
+  margin-bottom: 28px;
+  object-fit: cover;
+}
+
+.auth-visual-caption {
+  max-width: 400px;
+  text-align: center;
+}
+
+.auth-visual-caption h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.auth-visual-caption p {
+  font-size: 14px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+.auth-form-pane {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+}
+
+.auth-form-pane .auth-card {
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.08);
+}
+
+/* Empty state illustration */
+.empty-state-img {
+  width: 160px;
+  height: auto;
+  border-radius: 12px;
+  margin: 0 auto 16px;
+  display: block;
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+@media (max-width: 900px) {
+  .auth-split {
+    grid-template-columns: 1fr;
+  }
+  .auth-visual {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main-content > *,
+  .auth-visual-img,
+  .auth-form-pane .auth-card,
+  .empty-state-img {
+    animation: none !important;
+  }
+  .card,
+  .stat-card,
+  .btn,
+  .sidebar-link {
+    transition: none !important;
+  }
+}
+
+
+/* ==========================================================================
+   Enterprise SaaS Polish (Navy + Refined Blue)
+   ========================================================================== */
+
+h1, h2, h3, .page-title, .section-title {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.sidebar {
+  background: var(--color-sidebar-bg);
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.sidebar-brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+}
+
+.nav-link {
+  color: var(--color-sidebar-text);
+  border-radius: var(--radius-md);
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.nav-link:hover {
+  background: var(--color-sidebar-hover);
+  color: #FFFFFF;
+  text-decoration: none;
+  transform: translateX(2px);
+}
+
+.nav-link.active {
+  background: var(--color-sidebar-active);
+  color: var(--color-sidebar-text-active);
+  font-weight: 600;
+}
+
+.sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(2px);
+    z-index: 35;
+  }
+}
+
+.topbar {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.card,
+.stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.auth-visual {
+  background: radial-gradient(circle at 20% 20%, #1e3a8a 0%, #0f172a 72%);
+}

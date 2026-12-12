@@ -40,8 +40,23 @@ export function Login() {
   }
 
   return (
-    <div className="auth-page">
-      <div className="auth-card">
+    <div className="auth-split">
+      <div className="auth-visual">
+        <img
+          src="/images/auth-hero.jpg"
+          alt="ResolveDesk IT Helpdesk"
+          className="auth-visual-img"
+        />
+        <div className="auth-visual-caption">
+          <h2>Fast, reliable IT resolution</h2>
+          <p>
+            Track tickets, collaborate with agents, and meet every SLA target from one unified workspace.
+          </p>
+        </div>
+      </div>
+
+      <div className="auth-form-pane">
+        <div className="auth-card">
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 20 }}>
           <Headphones size={22} style={{ color: 'var(--color-primary)' }} />
           <h1 style={{ fontSize: 20, fontWeight: 600 }}>Sign in to ResolveDesk</h1>
@@ -89,6 +104,7 @@ export function Login() {
         <p style={{ marginTop: 16, fontSize: 13, color: 'var(--color-muted)', textAlign: 'center' }}>
           Need an account? <Link to="/register">Register</Link>
         </p>
+        </div>
       </div>
     </div>
   );
